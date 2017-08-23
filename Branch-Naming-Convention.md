@@ -1,4 +1,4 @@
-#Branch Naming
+# Branch Naming
 
 Branches being created should have the following format:
 
