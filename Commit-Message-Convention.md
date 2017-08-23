@@ -25,9 +25,9 @@ Any line cannot be longer than a 100 characters, meaning be concise.
 
 `<subject>` text should:
 
-use present tense: "save" not "saved" or "saving"
-not capitalize first letter i.e no "Carry to safety"
-not end with a dot (.)
+* use present tense: "save" not "saved" or "saving"
+* not capitalize first letter i.e no "Carry to safety"
+* not end with a dot (.)
 
 **Message body (optional)** If a body is to be written, it should:
 * written in present tense.
