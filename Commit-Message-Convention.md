@@ -14,6 +14,7 @@ refactor
 documentation
 style
 test
+
 <scope> should be something specific to the commit change. For example:
 
 costume
